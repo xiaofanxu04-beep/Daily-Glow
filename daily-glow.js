@@ -1,0 +1,60 @@
+const rituals = [
+  "Watch an old film you’ve loved for years.",
+  "Plan a short trip you might take soon, even if it’s just an idea.",
+  "Play a board game with friends and let time stretch.",
+  "Write a letter to your future self.",
+  "Try knitting or crocheting something small with your hands.",
+  "Read a novel set in winter.",
+  "Buy a bouquet of flowers or a small green plant.",
+  "Listen to a podcast on a topic you truly enjoy.",
+  "Follow a gentle yoga or meditation video.",
+  "Take a photo of the winter city and keep the moment.",
+  "Make yourself a cup of homemade fruit tea.",
+  "Learn a short hand-dance or simple choreography.",
+  "Walk through a local market and wander without a plan.",
+  "Draw a small doodle, just for yourself.",
+  "Create a winter playlist that feels like you.",
+  "Buy a hand cream you’ve never tried before.",
+  "Have a video call with family or a close friend.",
+  "Bake a small batch of warm cookies.",
+  "Choose a beautiful postcard and write a few winter wishes.",
+  "Attend a small live music performance.",
+  "Invite friends out for a hot pot dinner.",
+  "Do one small thing today to keep your body warm.",
+  "Write a short poem about winter.",
+  "Film a simple winter day vlog and share it.",
+  "Do a deep clean of your room.",
+  "Try a new winter makeup look or outfit.",
+  "Learn to cook a new dish.",
+  "Go to the supermarket and stock up on snacks.",
+  "Try a new hot drink at a nearby café and write a short review.",
+  "Put on a face mask and rest quietly.",
+  "Browse online shops and pick one soft, cozy item for yourself.",
+  "Sort through photos you took this year.",
+  "Go to the cinema and watch a newly released film.",
+  "Learn to sing a new song.",
+  "Paint a digital oil artwork, slowly.",
+  "Make yourself a cup of hot cocoa.",
+  "Go to bed earlier than usual and notice how tomorrow feels.",
+  "Look in the mirror and sincerely praise yourself — name at least ten things.",
+  "Host a tiny tea party for your plush toys.",
+  "Write down what’s been bothering you, then tear the paper up.",
+  "Watch videos of cute cats or dogs.",
+  "Learn a bit about winter skincare.",
+  "Make a reading list for the coming year.",
+  "Soak your feet in warm water before bed.",
+  "Create or buy a calendar for the new year.",
+  "Enjoy a glass of warm mulled wine.",
+  "Light a candle or some incense and soften the night.",
+  "Do a gentle full-body stretch.",
+  "Build something small with LEGO pieces.",
+  "Take a thirty-minute walk and let your thoughts wander."
+];
+
+const button = document.getElementById("glowButton");
+const result = document.getElementById("glowResult");
+
+button.addEventListener("click", () => {
+  const randomIndex = Math.floor(Math.random() * rituals.length);
+  result.textContent = rituals[randomIndex];
+});
